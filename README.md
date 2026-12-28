@@ -1,6 +1,6 @@
 # Hi, I'm Elvira 👋
 
-### Aspiring Full-Stack Developer | Python & Django
+### Junior Full-Stack Developer | Python & Django
 
 I'm a developer interested in building web applications and learning new technologies. I enjoy turning ideas into functional projects and improving my development skills.
 
